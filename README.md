@@ -1,15 +1,19 @@
-# 💫 About Me:
-👋 Hi, I'm Ashhad Hassan, a Computer Science student at FAST National University, passionate about software engineering, backend development, and AI-driven solutions.<br><br>💻 I enjoy designing scalable systems, building REST APIs, and exploring distributed architectures, microservices, and modern web technologies.<br><br>🛠️ **Tech Stack:** Python, C++, JavaScript, TypeScript, SQL, PostgreSQL, FastAPI, Node.js, ASP.NET Core, React, Docker, RabbitMQ, and Redis.<br><br>🚀 **Projects & Interests:**<br>- Building distributed systems using microservices, CQRS, and message queues.<br>- Developing backend services and full-stack applications.<br>- Exploring Artificial Intelligence, Machine Learning, and automation.<br>- Applying modern software engineering principles to solve real-world problems.<br><br>🏆 Participated in AI hackathons and network designing competitions, continuously learning and improving my technical skills.<br><br>🎯 My goal is to build reliable, scalable, and intelligent software while growing as a software engineer.<br><br>📫 Always open to learning, collaboration, and exciting tech projects!<br>
+# Syed Ashhad Hassan
 
+Computer Science student at FAST National University, Pakistan. I build backend services and applied ML systems, mostly in Python, TypeScript and C#, and I like measuring whether a system actually works before calling it done.
 
-# 💻 Tech Stack:
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Ashhadhassan&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Ashhadhassan&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Ashhadhassan&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+## Featured projects
 
----
-[![](https://komarev.com/ghpvc/?username=Ashhadhassan&icon=0&color=0)](https://visitcount.itsvg.in)
+**[Nokri](https://github.com/Ashhadhassan/Nokri)**: resume-to-job matcher. A FastAPI backend with three ranking engines (TF-IDF, MiniLM embeddings with FAISS, and a LightGBM LambdaRank re-ranker with calibrated fit bands) and a React + TypeScript web app with a job explorer and skill-gap insights. Runs with Docker, nginx, Postgres and Redis; CI runs Playwright end-to-end tests and Lighthouse. On 222 human-labelled test queries, the default engine reaches NDCG@5 0.721 against 0.662 for random ordering (95% bootstrap CIs in the repo).
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+**[MarketHub](https://github.com/Ashhadhassan/MarketHUb)**: multi-vendor e-commerce platform built as .NET 8 microservices with a React frontend. Database per service, a MassTransit saga over RabbitMQ for the order flow with stock release when payment fails, CQRS with MediatR, a YARP gateway and OpenTelemetry tracing.
+
+**[DocMind](https://github.com/Ashhadhassan/DocMind)**: multi-tenant document retrieval API on FastAPI and PostgreSQL with pgvector: API-key tenants, per-tenant rate limiting, background ingestion and cited extractive answers.
+
+## Stack
+
+- **Languages:** Python, TypeScript, JavaScript, C#, C++, C, SQL
+- **Backend:** FastAPI, ASP.NET Core, Express, PostgreSQL, Redis, RabbitMQ
+- **ML and search:** scikit-learn, LightGBM, sentence-transformers, FAISS, pgvector
+- **Frontend:** React, Next.js, Tailwind CSS
+- **Tooling:** Docker, nginx, GitHub Actions, Playwright
