@@ -56,18 +56,76 @@ Built at PROCOM '26 for JS Bank's AI in Banking challenge: flags odd transaction
 </tr>
 </table>
 
-## A result I like
+## By the numbers
 
-On Nokri I trained a LightGBM learning-to-rank model and an embedding search, then scored everything on 222 human-labelled resumes. The plain TF-IDF baseline won, so TF-IDF is what ships.
+On Nokri I trained a LightGBM learning-to-rank model and an embedding search, then scored everything on 222 human-labelled resumes. The plain TF-IDF baseline won, and it's 20 to 50 times faster, so TF-IDF is what ships.
 
-| Engine | NDCG@5 | p95 latency |
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ashhadhassan/Ashhadhassan/main/assets/nokri-quality-dark.svg">
+  <img src="https://raw.githubusercontent.com/Ashhadhassan/Ashhadhassan/main/assets/nokri-quality-light.svg" alt="Nokri NDCG@5 with 95% confidence intervals: TF-IDF 0.721, MiniLM + FAISS 0.698, LightGBM 0.696, random order 0.662" width="49%">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ashhadhassan/Ashhadhassan/main/assets/nokri-latency-dark.svg">
+  <img src="https://raw.githubusercontent.com/Ashhadhassan/Ashhadhassan/main/assets/nokri-latency-light.svg" alt="Nokri p95 latency: TF-IDF 4 ms, MiniLM + FAISS 92 ms, LightGBM 196 ms" width="49%">
+</picture>
+</p>
+
+Pantry-Solver gives up some recall for recipes you can actually cook: its picks need under one missing ingredient on average, less than half of what TF-IDF suggests.
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ashhadhassan/Ashhadhassan/main/assets/pantry-eval-dark.svg">
+  <img src="https://raw.githubusercontent.com/Ashhadhassan/Ashhadhassan/main/assets/pantry-eval-light.svg" alt="Pantry-Solver on 992 sessions: missing items in top 5 (IDF solver 0.89, TF-IDF 1.93, Jaccard 2.96, popularity 7.08) and Hit@10 (70.6%, 84.3%, 62.6%, 0.9%)" width="80%">
+</picture>
+</p>
+
+<details>
+<summary>Same numbers as a table</summary>
+
+| Nokri engine | NDCG@5 [95% CI] | p95 latency |
 |---|---|---|
-| Random order (the floor) | 0.662 | |
-| **TF-IDF** (shipped) | **0.721** | 4 ms |
-| MiniLM + FAISS | 0.698 | 92 ms |
-| LightGBM LambdaRank | 0.696 | 196 ms |
+| TF-IDF (shipped) | 0.721 [0.693 to 0.750] | 4 ms |
+| MiniLM + FAISS | 0.698 [0.666 to 0.728] | 92 ms |
+| LightGBM LambdaRank | 0.696 [0.663 to 0.729] | 196 ms |
+| Random order | 0.662 [0.630 to 0.692] | |
 
-<sub>95% bootstrap confidence intervals and the full write-up are in the <a href="https://github.com/Ashhadhassan/Nokri">Nokri README</a>.</sub>
+| Pantry-Solver algorithm | Missing items in top 5 | Hit@10 |
+|---|---|---|
+| IDF solver (ours) | 0.89 | 70.6% |
+| TF-IDF cosine | 1.93 | 84.3% |
+| Unweighted Jaccard | 2.96 | 62.6% |
+| Popularity | 7.08 | 0.9% |
+
+Charts are drawn by [`assets/make_charts.py`](assets/make_charts.py) from the numbers in each project's README.
+</details>
+
+## GitHub activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api?username=Ashhadhassan&show_icons=true&theme=github_dark&hide_border=true&bg_color=00000000">
+    <img src="https://github-readme-stats.shion.dev/api?username=Ashhadhassan&show_icons=true&hide_border=true&bg_color=00000000" alt="GitHub stats" height="165">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.shion.dev/api/top-langs/?username=Ashhadhassan&layout=compact&langs_count=6&theme=github_dark&hide_border=true&bg_color=00000000">
+    <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Ashhadhassan&layout=compact&langs_count=6&hide_border=true&bg_color=00000000" alt="Top languages" height="165">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=Ashhadhassan&theme=github-dark-blue&hide_border=true&background=00000000">
+    <img src="https://streak-stats.demolab.com/?user=Ashhadhassan&hide_border=true&background=00000000" alt="Contribution streak">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ashhadhassan/Ashhadhassan/output/github-snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/Ashhadhassan/Ashhadhassan/output/github-snake.svg" alt="Contribution graph being eaten by a snake">
+  </picture>
+</p>
 
 ## Right now
 
