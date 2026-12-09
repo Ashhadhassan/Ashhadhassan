@@ -63,11 +63,12 @@ On Nokri I trained a LightGBM learning-to-rank model and an embedding search, th
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ashhadhassan/Ashhadhassan/main/assets/nokri-quality-dark.svg">
-  <img src="https://raw.githubusercontent.com/Ashhadhassan/Ashhadhassan/main/assets/nokri-quality-light.svg" alt="Nokri NDCG@5 with 95% confidence intervals: TF-IDF 0.721, MiniLM + FAISS 0.698, LightGBM 0.696, random order 0.662" width="49%">
+  <img src="https://raw.githubusercontent.com/Ashhadhassan/Ashhadhassan/main/assets/nokri-quality-light.svg" alt="Nokri NDCG@5 with 95% confidence intervals: TF-IDF 0.721, MiniLM + FAISS 0.698, LightGBM 0.696, random order 0.662" width="75%">
 </picture>
+<br>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ashhadhassan/Ashhadhassan/main/assets/nokri-latency-dark.svg">
-  <img src="https://raw.githubusercontent.com/Ashhadhassan/Ashhadhassan/main/assets/nokri-latency-light.svg" alt="Nokri p95 latency: TF-IDF 4 ms, MiniLM + FAISS 92 ms, LightGBM 196 ms" width="49%">
+  <img src="https://raw.githubusercontent.com/Ashhadhassan/Ashhadhassan/main/assets/nokri-latency-light.svg" alt="Nokri p95 latency: TF-IDF 4 ms, MiniLM + FAISS 92 ms, LightGBM 196 ms" width="75%">
 </picture>
 </p>
 
